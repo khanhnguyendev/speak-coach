@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  /* Deep Space Theme */
+  --background: 240 18% 5%; /* #0B0B10 */
+  --foreground: 210 40% 98%; /* Soft White */
+
+  --primary: 262 83% 58%; /* #7C3AED Electric Violet */
+  --primary-foreground: 210 40% 98%;
+
+  --card: 240 18% 10%;
+  --card-foreground: 210 40% 98%;
+
+  --muted: 240 10% 20%;
+  --muted-foreground: 240 5% 65%;
+
+  --border: 240 10% 20%;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-border: hsl(var(--border));
+
+  --font-heading: var(--font-outfit);
+  --font-body: var(--font-work-sans);
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
